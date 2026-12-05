@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basil &amp; Ember | Menu</title>
+  <meta name="description" content="Wood-fired dishes, fresh pasta and homemade desserts. See the full menu at Basil &amp; Ember.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Basil &amp; Ember</h1>
+      <p>Wood-fired plates and fresh pasta, made from scratch every morning.</p>
+      <p class="legend"><span class="dot veg"></span> Vegetarian <span class="dot non"></span> Contains meat or fish</p>
+    </div>
+    <img class="hero-img" src="images/margherita.svg" alt="Illustration of a wood-fired pizza" width="400" height="300">
+  </header>
+  <nav class="tabs" aria-label="Menu sections"><a href="#starters">Starters</a><a href="#mains">Mains</a><a href="#desserts">Desserts</a><a href="#drinks">Drinks</a></nav>
+  <main>
+    <section class="pick" aria-label="Chef's pick">
+      <img src="images/pumpkin.svg" alt="Ember-roasted pumpkin" width="400" height="300">
+      <div class="pick-body">
+        <h2>Chef's pick today</h2>
+        <p class="pick-name">Ember-roasted pumpkin with whipped feta</p>
+        <p>Slow-roasted over oak, finished with toasted pumpkin seeds and chilli honey.</p>
+        <p class="pick-price">$14</p>
+      </div>
+    </section>
+
+    <section id="starters">
+      <h2>Starters</h2>
+      <ul class="grid">
+        <li class="card">
+          <img src="images/charred-corn.svg" alt="Charred Corn Ribs" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Charred Corn Ribs</h3><span class="price">$8</span></div><p>Smoked paprika butter, lime and parmesan.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/burrata.svg" alt="Burrata and Tomato" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Burrata &amp; Tomato</h3><span class="price">$11</span></div><p>Heirloom tomatoes, basil oil, grilled sourdough.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/calamari.svg" alt="Crispy Calamari" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot non" title="Contains meat or fish"></span><h3>Crispy Calamari</h3><span class="price">$12</span></div><p>Lemon aioli and pickled chilli.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/wings.svg" alt="Chicken Wings" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot non" title="Contains meat or fish"></span><h3>Chicken Wings</h3><span class="price">$10</span></div><p>Wood-fired, glazed with garlic and honey.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="mains">
+      <h2>Mains</h2>
+      <ul class="grid">
+        <li class="card">
+          <img src="images/tagliatelle.svg" alt="Wild Mushroom Tagliatelle" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Wild Mushroom Tagliatelle</h3><span class="price">$17</span></div><p>Fresh pasta, thyme cream, aged parmesan.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/margherita.svg" alt="Margherita Pizza" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Margherita Pizza</h3><span class="price">$14</span></div><p>San Marzano tomato, mozzarella and basil.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/salmon.svg" alt="Fire-grilled Salmon" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot non" title="Contains meat or fish"></span><h3>Fire-grilled Salmon</h3><span class="price">$22</span></div><p>Lemon butter, charred broccolini, new potatoes.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/smoked-chicken.svg" alt="Smoked Chicken Pizza" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot non" title="Contains meat or fish"></span><h3>Smoked Chicken Pizza</h3><span class="price">$16</span></div><p>Red onion, roasted peppers, chipotle cream.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/ribeye.svg" alt="Ribeye Steak" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot non" title="Contains meat or fish"></span><h3>Ribeye Steak</h3><span class="price">$28</span></div><p>300 g with herb butter, fries and side salad.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="desserts">
+      <h2>Desserts</h2>
+      <ul class="grid">
+        <li class="card">
+          <img src="images/cheesecake.svg" alt="Burnt Basque Cheesecake" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Burnt Basque Cheesecake</h3><span class="price">$9</span></div><p>Served with warm berry compote.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/fondant.svg" alt="Chocolate Fondant" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Chocolate Fondant</h3><span class="price">$9</span></div><p>Warm centre, vanilla ice cream. Takes 12 minutes.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/lemon-cake.svg" alt="Lemon Olive Oil Cake" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Lemon Olive Oil Cake</h3><span class="price">$7</span></div><p>Mascarpone and candied zest.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="drinks">
+      <h2>Drinks</h2>
+      <ul class="grid">
+        <li class="card">
+          <img src="images/lemonade.svg" alt="Fresh Lemonade" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Fresh Lemonade</h3><span class="price">$4</span></div><p>Mint and a pinch of sea salt.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/cold-brew.svg" alt="Cold Brew Coffee" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Cold Brew Coffee</h3><span class="price">$5</span></div><p>Steeped for 18 hours.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/basil-smash.svg" alt="Basil Smash" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>Basil Smash</h3><span class="price">$6</span></div><p>Basil, lime, cucumber and soda. Alcohol-free.</p></div>
+        </li>
+        <li class="card">
+          <img src="images/house-wine.svg" alt="House Red or White" width="400" height="300" loading="lazy">
+          <div class="card-body"><div class="card-top"><span class="dot veg" title="Vegetarian"></span><h3>House Red or White</h3><span class="price">$8</span></div><p>Per glass.</p></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div><h2>Visit us</h2><p>12 Orchard Lane<br>Open daily, 12:00 to 23:00</p></div>
+    <div><h2>Book a table</h2><p>hello@basilandember.example<br>+1 555 010 2030</p></div>
+    <p class="note">Please tell us about any allergies before you order.</p>
+  </footer>
+</body>
+</html>
