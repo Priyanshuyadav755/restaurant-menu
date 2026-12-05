@@ -18,15 +18,10 @@ restaurant-menu/
 └── README.md
 ```
 
-## Use your own photos
-Replace any file in `images/` with a photo, then update the `src` in `index.html`, for example `images/salmon.svg` to `images/salmon.jpg`. Use 4:3 photos for best results.
-
 ## Customise
 - Dishes and prices: edit `index.html`
 - Colours and fonts: edit the variables at the top of `css/style.css`
 
-## Deploy with GitHub Pages
-Repo **Settings → Pages → Branch: main → Save**.
 
 ## License
 MIT
